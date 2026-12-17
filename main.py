@@ -9,7 +9,7 @@ from pathlib import Path
 LINE = (
     "Because 'works on my machine' is all I can legally say: the machine "
     "was a container I deleted, the setup was 47 env vars I invented, and "
-    "the test suite was me running it once and nodding."
+    "the test suite was me running it once, nodding, and shipping it anyway."
 )
 
 
